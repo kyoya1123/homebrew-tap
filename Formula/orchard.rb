@@ -1,8 +1,8 @@
 class Orchard < Formula
   desc "Build and run iOS apps from git worktrees with xcodebuild"
   homepage "https://github.com/kyoya1123/Orchard"
-  url "https://github.com/kyoya1123/Orchard/archive/refs/tags/v0.1.12.tar.gz"
-  sha256 "4d7e0c5a52760f9f5d202b32ac4984a565a95cb3b8df06ae2b74a94e6f2120f0"
+  url "https://github.com/kyoya1123/Orchard/archive/refs/tags/v0.1.13.tar.gz"
+  sha256 "583ab2dae8502899d6edb3f3951763a9fb377945b83f013a963bc33ce059c87d"
   license "MIT"
   head "https://github.com/kyoya1123/Orchard.git", branch: "main"
 
