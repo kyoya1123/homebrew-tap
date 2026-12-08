@@ -1,9 +1,9 @@
 # Rendered by packaging/package-cli.sh and committed to the tap by packaging/release-cli.sh. Edit this template, not the copy in the tap.
 class Dfb < Formula
-  desc "Send screenshots to the DesignFeedback iPad app and get handwritten feedback back"
+  desc "Send screenshots to the DesignFeedback app on iPhone or iPad and get handwritten feedback back"
   homepage "https://github.com/kyoya1123/homebrew-tap"
-  url "https://github.com/kyoya1123/homebrew-tap/releases/download/dfb-v0.1.1/dfb-0.1.1.tar.gz"
-  sha256 "3faf1d7c6e5d6579f370b41edd619549a5000558e6f690f75c7a1f58a5fe6d06"
+  url "https://github.com/kyoya1123/homebrew-tap/releases/download/dfb-v0.1.2/dfb-0.1.2.tar.gz"
+  sha256 "7245439be8b26f4626b71a620768db2406ecbc4ccd4699a83bd8f8f2d7b74f86"
 
   # dfb is TypeScript that Node runs as is (type stripping), which needs Node 23.6 or later.
   depends_on "node"
