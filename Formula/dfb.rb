@@ -2,8 +2,8 @@
 class Dfb < Formula
   desc "Send screenshots to the DesignFeedback app on iPhone or iPad and get handwritten feedback back"
   homepage "https://github.com/kyoya1123/homebrew-tap"
-  url "https://github.com/kyoya1123/homebrew-tap/releases/download/dfb-v0.5.1/dfb-0.5.1.tar.gz"
-  sha256 "dbdeeb990ddd2ba9721cda714bc450ac01269cfe23e9d1e6aee78ff9c361a20c"
+  url "https://github.com/kyoya1123/homebrew-tap/releases/download/dfb-v0.5.2/dfb-0.5.2.tar.gz"
+  sha256 "97805215de2bda2249be1d063d806ce6bb417f580d0b2190e98d2d10afd8f185"
 
   # dfb is TypeScript that Node runs as is (type stripping), which needs Node 23.6 or later.
   depends_on "node"
